@@ -63,6 +63,6 @@ This code on the top is very important, this helps you to work transfer csv to j
 
 
 * This is the final of what it's look like for json:
-[Final Json](pic06.png)
+![Final Json](pic06.png)
 
 
