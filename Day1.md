@@ -32,6 +32,9 @@
     
      `if(name.lower()== "China")`
      
+
+### 9. Be able to make a temp-list of fruits
+
     `fruits = [ 'apple,grannysmith','orange','banana, big, small','strawberry, sweet',]`
     
     `for fruit in fruits:`
@@ -41,5 +44,3 @@
     `print(fruit)`
 
     `print(templist)`
-
-### 9. Be able to make a temp-list of fruits
