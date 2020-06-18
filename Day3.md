@@ -18,3 +18,5 @@ _--Integrated development environment_
 *         CSS (Cascading style sheets) {Styling [Artist]}
 *         Javascript {Programming Language interactivity[Wizard]}
 
+### 4. Index.html --default name for home page 
+
