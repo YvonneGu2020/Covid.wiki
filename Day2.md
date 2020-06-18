@@ -56,6 +56,13 @@ This code is very important. Do not forget to close the fileout, it will have lo
 
 
 ### 4. What is **JSON**? _(Javascript Object Notation--most common data format on web)_
+* The test out one look like this:
+
+  ``` data = [{'conf': 54146, 'lon': '-73.5491', 'cname': 'Canada', 'lat': '52.9399', 'pname': 'Quebec'}, {'conf': 2562, 'lon': '-88.4791', 'cname': 'Mexico', 'lat': '19.1817', 'pname': 'Quintana Roo'}, {'conf': 1533, 'lon': '-100.3899', 'cname': 'Mexico', 'lat': '20.5888', 'pname': 'Queretaro'}, {'conf': 1066, 'lon': '153.0251', 'cname': 'Australia', 'lat': '-27.4698', 'pname': 'Queensland'}, {'conf': 128, 'lon': '-75.6674', 'cname': 'Colombia', 'lat': '4.461', 'pname': 'Quindio'}, {'conf': 18, 'lon': '95.9956', 'cname': 'China', 'lat': '35.7452', 'pname': 'Qinghai'}] ```
+
+
+
+---------------------------------------------------------NEXT------------------------------------------------------------------------
 
 `delfirst = fileobj.readline ()`
 
