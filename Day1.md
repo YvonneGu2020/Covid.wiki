@@ -30,17 +30,21 @@
 
 ### 8. Set a lower cases & split : 
     
-     `if(name.lower()== "China")`
+     
+     if(name.lower()== "China")
+     
      
 
 ### 9. Be able to make a temp-list of fruits
 
-    `fruits = [ 'apple,grannysmith','orange','banana, big, small','strawberry, sweet',]`
     
-    `for fruit in fruits:`
+     fruits = [ 'apple,grannysmith','orange','banana, big, small','strawberry, sweet',]
+    
+     for fruit in fruits:
 
-    `templist = fruit.split (",")`
+     templist = fruit.split (",")
 
-    `print(fruit)`
+     print(fruit)
 
-    `print(templist)`
+     print(templist)
+    
